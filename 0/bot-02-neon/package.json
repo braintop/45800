@@ -1,0 +1,20 @@
+{
+  "name": "bot-02-neon",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "setup": "node create-table.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "grammy": "^1.48.0",
+    "pg": "^8.23.1"
+  }
+}
