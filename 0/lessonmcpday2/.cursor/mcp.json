@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "customers": {
+      "command": "node",
+      "args": [
+        "/Users/braintopltd/Desktop/lessonmcpday2/index.js"
+      ]
+    }
+  }
+}
