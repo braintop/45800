@@ -155,4 +155,4 @@ function createServer() {
   return server
 }
 serveStdio(createServer)
-console.error('השרת רץ...')
+console.log('השרת רץ...')
